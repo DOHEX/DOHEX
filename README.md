@@ -37,7 +37,7 @@ let dohex = Dev {
 
 ### ✍️ Latest Posts
 
-<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:START -->- [在 Arch Linux 上配置 mpv：迁移 PlayKit 与 mpv-config](https://blog.dohex.top/posts/mpv-vapoursynth-arch/) <sub>2026-07-23</sub>
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More on blog.dohex.top](https://blog.dohex.top)
